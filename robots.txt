@@ -1,0 +1,6 @@
+# Entwurf – Vorschau ist für Suchmaschinen gesperrt. Vor dem Livegang ersetzen durch:
+# User-agent: *
+# Allow: /
+# Sitemap: https://www.DOMAIN-FOLGT.de/sitemap.xml
+User-agent: *
+Disallow: /
